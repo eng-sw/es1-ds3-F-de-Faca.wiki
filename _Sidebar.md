@@ -7,7 +7,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Cadastro de Entrada](./CdU001– Cadastro)
+ - [CdU001 - Cadastro de Entrada](./CdU001–Cadastro de Entrada)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
