@@ -8,6 +8,30 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
+**Resumo**: Cadastro de Pagamento/Recebimento.  
+**Tipo**: Concreto  
+**Atores**:  
+ - *Primário*: Admin
+ - *Secundário*: Contador
+
+## Fluxo Principal de Eventos:
+P1. O ator solicita abrir uma nova receita.
+P2. O sistema apresenta um formulário para ser preenchido.   
+P3. O ator ator preenche o formulário e envia de volta ao sistema.   
+P4. O sistema notifica o usuário que foi cadastrado.
+
+## Fluxos Alternativos:  
+
+<a name="a1"/>    
+
+### A1 Cadastro com sucesso  
+A1.1. Sistema envia uma notificação para o contador. 
+
+<a name="a2"/>
+
+### A2. Cadastro sem sucesso.
+A2.1. Sistema notifica que não foi cadastrado e envia o formulário para ser preenchido novamente.  
+
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
