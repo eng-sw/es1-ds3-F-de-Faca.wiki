@@ -1,4 +1,4 @@
-# CdU001 - Especificação do Caso de Uso
+# CdU001 - Cadastro de Entrada
 
 
 ### Histórico da Revisão
