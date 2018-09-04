@@ -16,9 +16,9 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 P1. O ator solicita abrir uma nova receita.
-P2. O sistema apresenta um formulário para ser preenchido.   
+P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
 P3. O ator ator preenche o formulário e solicita o cadastro.   
-P4. O sistema salva o formulário e notifica o usuário. [MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002)
+P4. O sistema salva o formulário e notifica o usuário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))
 
 
 **Resumo**: resumo do caso de uso.  
