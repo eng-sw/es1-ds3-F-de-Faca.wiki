@@ -1,4 +1,4 @@
-# CdU001 - Cadastro de Entrada
+# CdU001 - Cadastrar pagamento
 
 
 ### Histórico da Revisão
@@ -8,11 +8,10 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
-**Resumo**: Cadastro de Pagamento/Recebimento.  
+**Resumo**: Cadastro de pagamentos para controle de de orçamento e pagamentos de impostos.  
 **Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Admin
- - *Secundário*: Contador
 
 ## Fluxo Principal de Eventos:
 P1. O ator solicita abrir uma nova receita.
