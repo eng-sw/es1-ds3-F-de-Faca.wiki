@@ -9,9 +9,13 @@ Data|Versão|Descrição|Autor
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
 ### RNG001  
-A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
+Em relação ao formulário para cadastro de receitas:
+- Utiliza a moeda Real para o cadastro.
+- Aceita em quaisquer datas (passado e futuro).
+- O cadastro de um anexo é opcional.
+- O valor tem que ser diferente de 0.
+
 ### RNG002  
-A descrição da regra ... 
 
 ***
 
