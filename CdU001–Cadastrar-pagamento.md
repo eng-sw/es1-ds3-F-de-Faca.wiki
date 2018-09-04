@@ -6,18 +6,18 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |08/09|1.0|Versão inicial|Luiz H.
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar pagamento)"/>
 
 **Resumo**: Cadastro de pagamentos para controle de de orçamento e pagamentos de impostos.  
 **Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Admin
+ - *Primário*: Administrador
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita abrir uma nova receita.  
+P1. O administrador solicita abrir uma nova receita.  
 P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
-P3. O ator ator preenche o formulário e solicita o cadastro.   
-P4. O sistema salva o formulário e notifica o usuário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))  
+P3. O administrador preenche o formulário e solicita o cadastro.   
+P4. O sistema salva o formulário e notifica o administrador. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))  
 
 
 **Resumo**: resumo do caso de uso.  
