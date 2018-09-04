@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |08/09/18|1.0|Versão inicial|Mannu
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar recebimento)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[User]-(Cadastrar recebimento)"/>
 
 **Resumo**: Cadastro de recebimentos para controle de orçamento e gestão administrativa.  
 **Tipo**: Concreto  
