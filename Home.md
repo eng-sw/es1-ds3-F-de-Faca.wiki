@@ -8,6 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Cadastrar pagamento](./CdU001–Cadastrar-pagamento)
+ - [CdU002 - Cadastrar de recebimento](./CdU002---Cadastrar-recebimento)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
