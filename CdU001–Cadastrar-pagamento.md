@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar pagamento)"/>
 
-**Resumo**: Cadastro de pagamentos para controle de de orçamento e pagamentos de impostos.  
+**Resumo**: Cadastro de pagamentos para controle de orçamento e pagamentos de impostos.  
 **Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Administrador
