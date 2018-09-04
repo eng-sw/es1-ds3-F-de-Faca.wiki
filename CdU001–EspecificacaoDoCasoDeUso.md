@@ -17,20 +17,9 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:
 P1. O ator solicita abrir uma nova receita.
 P2. O sistema apresenta um formulário para ser preenchido.   
-P3. O ator ator preenche o formulário e envia de volta ao sistema.   
-P4. O sistema notifica o usuário que foi cadastrado.
+P3. O ator ator preenche o formulário e solicita o cadastro.   
+P4. O sistema salva o formulário e notifica o usuário. [MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002)
 
-## Fluxos Alternativos:  
-
-<a name="a1"/>    
-
-### A1 Cadastro com sucesso  
-A1.1. Sistema envia uma notificação para o contador. 
-
-<a name="a2"/>
-
-### A2. Cadastro sem sucesso.
-A2.1. Sistema notifica que não foi cadastrado e envia o formulário para ser preenchido novamente.  
 
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
