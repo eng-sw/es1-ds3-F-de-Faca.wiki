@@ -3,10 +3,10 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|04/09/18|1.0|Documento inicial|Mannu
   
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
+_O propósito deste sistema é solicitar, cadastrar e gerir gastos de empresas de diversos setores que apresenta contadores, usuários e administradores. As necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
 A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
