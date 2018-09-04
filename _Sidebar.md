@@ -7,8 +7,9 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Cadastro de Entrada](./CdU001–Cadastrar-pagamento)
+ - [CdU001 - Cadastrar de pagamento](./CdU001–Cadastrar-pagamento)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
  - [CdT001 – Gerenciar Monografia](./CdT001-NOME-FUNCIONALIDADE)
+
