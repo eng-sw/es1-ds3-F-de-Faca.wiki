@@ -4,7 +4,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|08/09|1.0|Versão inicial|Luiz H.
+|08/09/18|1.0|Versão inicial|Luiz H.
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar pagamento)"/>
 
