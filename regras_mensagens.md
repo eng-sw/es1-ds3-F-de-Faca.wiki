@@ -19,6 +19,9 @@ A descrição da regra ...
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+-Foi cadastrado com o sucesso (Notificação)
 ### MSG002:  
-Mensagem a ser apresentada...
+-Não foi cadastrado com o sucesso (Notificação)
+
+
+//Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
