@@ -11,14 +11,14 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
+<sub>_O problema encontrado foi a administração falha para a contabilidade de empresas, tendo em vista o gerenciamento escasso de muitos setores, prejudicando o conhecimento da origem dos gastos e ganhos constantes._</sub>  
 
 
 O problema de|**DESCREVER O PROBLEMA** 
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta|**Administradores, Contadores e Empresários**  
+cujo impacto é|**Desconhecimento da origem dos gastos e ganhos de uma empresa** 
+uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 
 
 ## 3. Definição das Partes Interessadas  
@@ -27,7 +27,7 @@ uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
 ### Cliente  
 
 Nome|Descrição|Responsabilidades
------|------|---------
+User|------|Cadastrar recebimento
 _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
 
 ### Time de Desenvolvimento
