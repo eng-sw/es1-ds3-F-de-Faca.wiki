@@ -27,7 +27,7 @@ uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 ### Cliente  
 
 Nome|Descrição|Responsabilidades
-User|------|Cadastrar recebimento
+|User|------|Cadastrar recebimento
 _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
 
 ### Time de Desenvolvimento
