@@ -12,10 +12,10 @@ _O propósito deste sistema é solicitar, cadastrar e gerir gastos de empresas d
 <sub>_O problema encontrado foi a administração falha para a contabilidade de empresas, tendo em vista o gerenciamento escasso de muitos setores, prejudicando o conhecimento da origem dos gastos e ganhos constantes._</sub>  
 
 
-O problema de|**DESCREVER O PROBLEMA** 
+O problema de|**Desconhecimento da origem dos gastos e ganhos de uma empresa** 
 -------------|-------------------------------------
 afeta|**Administradores, Contadores e Empresários**  
-cujo impacto é|**Desconhecimento da origem dos gastos e ganhos de uma empresa** 
+cujo impacto é|**Gasto excessivo em diversos departamentos** 
 uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 
 
@@ -25,7 +25,12 @@ uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 ### Cliente  
 
 Nome|Descrição|Responsabilidades
-|User|------|Cadastrar recebimento
+-----|------|---------
+User|Usuário que atende no caixa|Responsável em dar entrada no dinheiro 
+-----|------|---------
+Admin|Supervisor ou gerente dos usuários|Responsavel em dar baixa no pagamentos e gastos mensais além de também dar entrada no dinheiro
+-----|------|---------
+Contador|Calcula as contas para o pagamento de impostos|Responsável por dar baixa em pagamentos de impostos e retirar relatórios 
 _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
 
 ### Time de Desenvolvimento
