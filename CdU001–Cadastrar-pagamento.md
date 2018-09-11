@@ -4,7 +4,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|08/09/18|1.0|Versão inicial|Luiz H.
+|10/09/18|1.0|Versão inicial|Luiz H. & Mannu
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar pagamento)"/>
 
@@ -23,11 +23,11 @@ P4. O sistema salva o formulário e notifica o administrador. ([MSG001](./regras
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Administrador  
+ - *Secundário*: -
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
+P1. O Administrador solicita uma cobrança.  
 P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
 P3. O ator escolhe a opção de consulta. ([A1](#a1))   
 P4. ...
