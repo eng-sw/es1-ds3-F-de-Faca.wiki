@@ -50,7 +50,7 @@ O   | **Sistema de Contabilidade ML**
 É um| **Sistema administrativo**   
 Que | **Auxilia o controle de gastos e ganhos para empresas eficientes**   
 Ao contrário| **do Sistema de Contabilidade MD**   
-Nosso produto| * Possui ferramentas e soluções pensadas para uma melhor administração em cada setor empresarial, com confiabilidade para a sua empresa*   
+Nosso produto| *Possui ferramentas e soluções pensadas para uma melhor administração em cada setor empresarial, com confiabilidade para a sua empresa*   
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
