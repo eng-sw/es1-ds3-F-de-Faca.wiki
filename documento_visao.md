@@ -25,30 +25,31 @@ uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 ### Cliente  
 
 Nome|Descrição|Responsabilidades
+----|----------|--------------------------
 User|Usuário que atende no caixa|Responsável em dar entrada no dinheiro 
 Admin|Supervisor ou gerente dos usuários|Responsável em dar baixa no pagamentos e gastos mensais além de também dar entrada no dinheiro
 Contador|Calcula as contas para o pagamento de impostos|Responsável por dar baixa em pagamentos de impostos e retirar relatórios 
-Cliente|Fornece o pagamento
+Cliente|Fornece o pagamento da divida|Responsável por dar entrada no dinheiro da empresa
 
 ### Time de Desenvolvimento
 
 Nome|Descrição|Responsabilidades
------|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
-
-
+----|----------|--------------------------
+Luiz H|Programador|Produzir trabalhos de escola
+Mannu|Programadora|Produzir trabalhos de escola
+_Professor Rodrigo Noll_ |_Professor de Engenharia de Software no Instituto Federal Campus Canoas_| Responsável por garantir que o sistema será desenvolvido como o esperado.
 
 ## 4. Descrição do Produto  
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
-Para| **CONSUMIDOR FINAL**  
+Para| **Empresas**  
 ----|------  
-Que | **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**   
-O   | **NOME DO PRODUTO**   
-É um| **CATEGORIA DO PRODUTO**   
-Que | **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**   
-Ao contrário| **CONCORRENTES NO MERCADO**   
-Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**   
+Que | **Buscam uma gestão adequada de contabilidade**   
+O   | **Sistema de Contabilidade ML**   
+É um| **Sistema administrativo**   
+Que | **Auxilia o controle de gastos e ganhos para empresas eficientes**   
+Ao contrário| **do Sistema de Contabilidade MD**   
+Nosso produto| ** Possui ferramentas e soluções pensadas para uma melhor administração em cada setor empresarial, com confiabilidade para a sua empresa**   
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
@@ -70,7 +71,7 @@ Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**
        - Atores Envolvidos:  
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
-_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
+_ As tecnologias envolvidas no projeto foram de caráter de software, utilizando as ferramentas Mockups e Astah._
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
