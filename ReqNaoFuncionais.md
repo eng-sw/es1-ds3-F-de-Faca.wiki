@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|10/09/18|1.0|------- | Mannu
 
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
