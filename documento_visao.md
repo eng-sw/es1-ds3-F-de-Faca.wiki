@@ -25,8 +25,8 @@ uma boa solução seria|**Gerenciamento adequado, administração eficiente**
 ### Cliente  
 
 Nome|Descrição|Responsabilidades
-User|Usuário que atende no caixa|Responsável em dar entrada no dinheiro 
-Admin|Supervisor ou gerente dos usuários|Responsavel em dar baixa no pagamentos e gastos mensais além de também dar entrada no dinheiro
+Cliente|Usuário que atende no caixa|Responsável em dar entrada no dinheiro 
+Admin|Supervisor ou gerente dos usuários|Responsável em dar baixa no pagamentos e gastos mensais além de também dar entrada no dinheiro
 Contador|Calcula as contas para o pagamento de impostos|Responsável por dar baixa em pagamentos de impostos e retirar relatórios 
 _Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
 
