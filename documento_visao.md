@@ -3,7 +3,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|11/09/18|1.0|Documento 2.0|Mannu
+|04/09/18|1.0|Documento|Mannu
+|11/09/18|1.2|Documento modificado|Mannu
   
 ## 1. Objetivo  
 _O propósito deste sistema é solicitar, cadastrar e gerir gastos de empresas de diversos setores que apresenta contadores, usuários e administradores._
