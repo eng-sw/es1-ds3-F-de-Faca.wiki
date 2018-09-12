@@ -19,7 +19,7 @@ P3. O contador preenche o formulário e solicita o cadastro do pagamento e do im
 P4. O sistema salva o formulário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))(A1)  
 
 
-## Fluxo de Alternativo:
+## Fluxo Alternativo:
 ### A1 Gerar documentação do imposto. 
 A1.1. O sistema emite ao contador um pdf de documentos. ([MSG003](./regras_mensagens#msg001),[RNG002](./regras_mensagens#rng002))
 A1.2. O contador seleciona se quer baixar, imprimir ou ignorar.
