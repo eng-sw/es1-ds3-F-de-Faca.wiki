@@ -14,6 +14,9 @@ Em relação aos formulário de movimentação de dinheiro:
 - O cadastro de um anexo é opcional.
 - O valor tem que ser maior que 0.
 
+### RNG002  
+- O sistema irá disponibilizar documentos apenas em PDF
+
 
 ***
 
