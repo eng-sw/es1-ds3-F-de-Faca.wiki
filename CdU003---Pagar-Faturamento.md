@@ -8,13 +8,14 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Pagar faturamento)"/>
 
-**Resumo**: Pagamento de faturamentos para controle de orçamento e pagamentos de impostos.  
+**Resumo**: Pagamento de faturamentos para controle de orçamento e dívidas.  
 **Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Administrador
+ - *Primário*: Cliente
 
 ## Fluxo Principal de Eventos:
-P1. O administrador solicita abrir uma nova receita.  
+P1. O cliente solicita abrir uma nova receita.  
 P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
-P3. O administrador preenche o formulário e solicita o cadastro.   
-P4. O sistema salva o formulário e notifica o administrador. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))  
+P3. O cliente preenche o formulário e solicita o cadastro. 
+P4. Caso o faturamento estiver em atraso, o cliente poderá negociar a dívida. 
+P5. O sistema salva o formulário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))  
