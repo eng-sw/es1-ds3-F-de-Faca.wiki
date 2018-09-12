@@ -14,7 +14,7 @@ Data|Versão|Descrição|Autor
  - *Primário*: User
 
 ## Fluxo Principal de Eventos:
-P1. O user solicita abrir uma nova receita.  
+P1. O cobrador solicita abrir uma nova receita.  
 P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
-P3. O user preenche o formulário e solicita o cadastro.   
-P4. O sistema salva o formulário e notifica o user. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))
+P3. O cobrador preenche o formulário e solicita o cadastro.   
+P4. O sistema salva o formulário e notifica o cobrador. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))
