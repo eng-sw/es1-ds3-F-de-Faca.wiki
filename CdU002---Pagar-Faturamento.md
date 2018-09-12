@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 <img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Pagar faturamento)"/>
 
 **Resumo**: Pagamento de faturamentos para controle de orçamento e pagamentos de impostos.  
-**Tipo**: Concreto 
+**Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Administrador
 
