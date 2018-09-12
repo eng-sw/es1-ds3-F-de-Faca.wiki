@@ -14,7 +14,13 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:
 P1. O contador solicita abrir uma nova receita de declaração.  
-P2. O sistema apresenta um formulário para ser preenchido. ([RNG003](./regras_mensagens#rng003))  
+P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
 P3. O contador preenche o formulário e solicita o cadastro do pagamento e do imposto declarado.    
-P4. O sistema salva o formulário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))  
-P5. Se for necessário enviar para o governo regulador local algum documento, o cliente pode gerar documentos a serem impressos.
+P4. O sistema salva o formulário. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))(E1)  
+P5. 
+
+
+## Fluxo de extensão de Evento:
+E1. O sistema emite ao contador um pdf de documentos. ([MSG003](./regras_mensagens#msg001))
+E2. O contador seleciona se quer baixar, imprimir ou ignorar.
+E3. O sistema executa a função selecionada pelo contador.
