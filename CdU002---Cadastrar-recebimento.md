@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 **Resumo**: Cadastro de recebimentos para controle de orçamento e gestão administrativa.  
 **Tipo**: Concreto  
 **Atores**:  
- - *Primário*: User
+ - *Primário*: Cobrador
 
 ## Fluxo Principal de Eventos:
 P1. O cobrador solicita abrir uma nova receita.  
