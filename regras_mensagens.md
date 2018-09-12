@@ -24,6 +24,8 @@ Em relação aos formulário de movimentação de dinheiro:
 -Foi cadastrado com o sucesso (Notificação)
 ### MSG002:  
 -Não foi cadastrado com o sucesso (Notificação)
+### MSG003:  
+-Selecione o que deseja fazer com a documentação dessa declaração de imposto (Notificação)
 
 
 //Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
