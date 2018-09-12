@@ -21,6 +21,5 @@ P4. O sistema salva o formulário e notifica o cliente. ([MSG001](./regras_mensa
 
 ## Fluxo Alternativo:
 ### A1 Negociar dívida.
-A1.1. Caso o faturamento esteja em atraso, o cliente poderá negociar a dívida ao solicitar função ao sistema.  
-A1.2. O cliente decide se quer negociar ou não a dívida.  
-A1.3. O sistema executa a função selecionada pelo cliente.
+A1.1. Caso o faturamento esteja em atraso, o cliente poderá negociar a dívida ao solicitar função ao sistema.   
+A1.2. O sistema executa a função selecionada pelo cliente.
