@@ -20,4 +20,5 @@ P3. O cliente preenche o formulário e solicita o cadastro.(A1)
 P4. O sistema salva o formulário e notifica o cliente. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))
 
 ## Fluxo Alternativo:
-A1. Caso o faturamento estiver em atraso, o cliente poderá negociar a dívida.
+### A1 Negociar dívida.
+A1.1. Caso o faturamento estiver em atraso, o cliente poderá negociar a dívida.
