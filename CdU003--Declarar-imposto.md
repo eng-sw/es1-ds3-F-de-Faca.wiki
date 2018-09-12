@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |11/09/18|1.0|Versão inicial|Luiz H.
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Contador]-(Negociar dívida)-->(Cadastrar pagamento)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[Contador]-(Negociar dívida)"/>
 
 **Resumo**: Cadastro de pagamentos para controle de orçamento e pagamentos de impostos.  
 **Tipo**: Concreto  
