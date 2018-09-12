@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+11/09/2018|1.0|Pagina base|Luiz H.
 
 ##Link moqups: https://app.moqups.com/luli.broch@gmail.com/l57BPDEKu6/view
 
