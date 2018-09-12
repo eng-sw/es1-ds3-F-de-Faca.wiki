@@ -16,8 +16,8 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:
 P1. O cliente solicita abrir uma nova receita.  
 P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
-P3. O cliente preenche o formulário e solicita o cadastro.(E1)   
+P3. O cliente preenche o formulário e solicita o cadastro.(A1)   
 P4. O sistema salva o formulário e notifica o cliente. ([MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002))
 
-## Fluxo de extensão de Evento:
-E1. Caso o faturamento estiver em atraso, o cliente poderá negociar a dívida.
+## Fluxo Alternativo:
+A1. Caso o faturamento estiver em atraso, o cliente poderá negociar a dívida.
