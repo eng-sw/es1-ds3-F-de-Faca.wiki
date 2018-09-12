@@ -21,6 +21,6 @@ P5.
 
 
 ## Fluxo de extensão de Evento:
-E1. O sistema emite ao contador um pdf de documentos. ([MSG003](./regras_mensagens#msg001))
+E1. O sistema emite ao contador um pdf de documentos. ([MSG003](./regras_mensagens#msg001),[RNG002](./regras_mensagens#rng002))
 E2. O contador seleciona se quer baixar, imprimir ou ignorar.
 E3. O sistema executa a função selecionada pelo contador.
