@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
-### RNG001: Os campos a serem preenchidos são: nome completo,CPF, RG e valor.
+### RNG001: Os campos a serem preenchidos são: informações do pagamento,valor, nome completo e E-mail de notificação.
 
 ### RNG002: Cada campo a ser preenchido no formulário, exceto o campo valor, deverá ter no  minimo 5 caracteres. Caso o preenchimento seja diferente, apresenta a MSG001.
 
