@@ -25,7 +25,7 @@ P8. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
 
-A1 Editar dados do formulário
+#### A1 Editar dados do formulário
 
 A1.1. Em P4, o administrador seleciona o pagamento cadastrado desejado para editar os dados preenchidos anteriormente.
 
@@ -39,7 +39,7 @@ A1.5. Retorna a P5.
 
 
 
-A2. Excluir trabalho cadastrado
+#### A2. Excluir trabalho cadastrado
 
 A2.1. Em P2, o administrador seleciona um pagamento cadastrado para excluir.
 
@@ -53,7 +53,7 @@ A2.4. Retorna para P2.
 
 ## Fluxos de Exceção:
 
-E1. Erro no preenchimento
+#### E1. Erro no preenchimento
 
 E1.1. Em P5, o sistema verifica que os dados não correspondem a RNG002.([RNG002](./regras_mensagens#rng004)) 
 
@@ -61,7 +61,7 @@ E1.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg
 
 E1.3. Retorna para P4.
 
-E2. Erro na conexão de rede
+#### E2. Erro na conexão de rede
 
 E2.1. Em P6, o sistema verifica que não foi possível acessar o banco de dados para salvar os dados preenchidos, pois não há conexão de rede de Internet.
 
