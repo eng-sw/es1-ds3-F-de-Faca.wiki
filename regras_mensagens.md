@@ -3,32 +3,28 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|04/09/18|1.0|Regras de negócio|Luiz H.
+|24/09/18|2.0|Regras de negócio|Emannuelli.
 
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
-### RNG001  
-Em relação aos formulário de movimentação de dinheiro:
-- Utiliza a moeda Real para o cadastro.
-- O cadastro de um anexo é opcional.
-- O valor tem que ser maior que 0.
+###RNG001: Os campos a serem preenchidos são: nome completo,CPF, RG e valor.
 
-### RNG002  
-- O sistema irá disponibilizar documentos apenas em PDF
+###RNG002: Cada campo a ser preenchido no formulário, exceto o campo valor, deverá ter no  minimo 5 caracteres. Caso o preenchimento seja diferente, apresenta a MSG001.
 
+###RNG003: Os dados deverão ter modificações em relação à versão anterior. Caso contrário, apresenta a MSG003.
+
+###RNG004: Para a exclusão de um pagamento, os dados de nome completo no cadastro do pagamento devem ser iguais ao dados de nome completo na conta atual. Caso contrário apresentar MSG004.
 
 ***
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
-### MSG001:  
--Foi cadastrado com o sucesso (Notificação)
-### MSG002:  
--Não foi cadastrado com o sucesso (Notificação)
-### MSG003:  
--Selecione o que deseja fazer com a documentação dessa declaração de imposto (Notificação)
-
-
+### MSG001: Dados informados de forma incorreta[ERRO]
+### MSG002: Cadastrado com sucesso [SUCESSO]
+### MSG003: Dados iguais à versão anterior![ERRO]
+### MSG004: Exclusão impossível! [ERRO]
+### MSG005: Excluído![SUCESSO]
+### MSG006: Sem conexão de internet para salvar dados! [ERRO]
 //Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
