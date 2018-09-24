@@ -39,7 +39,7 @@ A1.5. Retorna a P5.
 
 
 
-#### A2. Excluir trabalho cadastrado
+#### A2. Excluir pagamento cadastrado
 
 A2.1. Em P2, o administrador seleciona um pagamento cadastrado para excluir.
 
