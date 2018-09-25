@@ -19,7 +19,7 @@ P2. O sistema apresenta lista de opções disponíveis.
 P3. O contador solicita declarar imposto.  
 P4. O sistema apresenta um formulário para ser preenchido. ([RNG005](./regras_mensagens#rng005))  
 P5. O contador preenche o formulário e solicita o cadastro do pagamento do imposto.    
-P6. O sistema valida os dados informados e salva no banco de dados, fazendo o cadastro de pagamento com os dados do imposto informados também. ([MSG001](./regras_mensagens#msg001)) 
+P6. O sistema valida os dados informados e salva no banco de dados, fazendo o cadastro de pagamento com os dados do imposto informados também. ([MSG001](./regras_mensagens#msg001))   
 P7. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
