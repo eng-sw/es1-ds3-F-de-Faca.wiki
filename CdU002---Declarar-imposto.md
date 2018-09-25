@@ -25,15 +25,15 @@ P8. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
 
-#### A1. Gerar documentação do imposto. 
+#### A1. Gerar documentação do imposto.   
 A1.1. Em P4, O sistema verifica que o contador solicitou gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
-A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de uma caixa de texto flutuante. ([MSG005](./regras_mensagens#msg005))   
+A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de uma caixa de texto flutuante. ([MSG005](./regras_mensagens#msg005))  
 A1.3. Retorna a P7.
 
 #### A2. Emitir para receita
-A2.1. Em P4, O sistema emite uma cópia de documentos para o contador.
-A2.2  O contador valida os dados e emite de volta ao sistema. ([RNG007](./regras_mensagens#rng007)) ([MSG009](./regras_mensagens#msg009))
-A2.3  O sistema envia todos os dados e notas fiscais para a receita.
+A2.1. Em P4, O sistema emite uma cópia de documentos para o contador.  
+A2.2  O contador valida os dados e emite de volta ao sistema. ([RNG007](./regras_mensagens#rng007)) ([MSG009](./regras_mensagens#msg009))  
+A2.3  O sistema envia todos os dados e notas fiscais para a receita.  
 A2.2. O sistema apresenta na tela uma mensagem. ([MSG006](./regras_mensagens#msg006))   
 A2.3. Retorna a P4.
 
