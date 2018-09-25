@@ -24,7 +24,7 @@ P7. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
 
-#### A1 Negociar divida
+#### A1. Negociar divida
 
 A1.1. Em P4, o cliente seleciona a opção de negociar a divida.
 
