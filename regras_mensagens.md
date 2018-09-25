@@ -8,13 +8,13 @@ Data|Versão|Descrição|Autor
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
-### RNG001: Os campos a serem preenchidos são: nome do titular,código da fatura,valor pago, meio de pagamento e Email pagador, sendo o último não obrigatório. O comprovante do pagamento no banco também deverá ser incluído por anexo.
+### RNG001: Os campos a serem preenchidos são: nome do titular,código da fatura,valor pago, meio de pagamento e Email pagador, sendo o último não obrigatório. O comprovante do pagamento no banco também deverá ser incluído por anexo pelo cliente. Terá uma opção de negociar a dívida caso o documento esteja vencido, sendo opcional.
 
-### RNG002: Os campos: nome do titular e código da fatura deverão ter no  minimo 5 caracteres. Caso o preenchimento seja diferente, apresenta a MSG001.
+### RNG002: Os campos: nome do titular e código da fatura deverão ter no  minimo 5 caracteres. O campo Email pagador, caso seja preenchido, deverá possuir o caractere '@' para ser validado. Caso o preenchimento seja diferente, apresenta a MSG001.
 
-### RNG003: Os dados deverão ter modificações em relação à versão anterior. Caso contrário, apresenta a MSG003.
+### RNG003: Os campos para preenchimento serão: Nome do titular, Email para contato, Código da conta em atraso, Telefone 1 para contato e Telefone 2 para contato.
 
-### RNG004: Para a exclusão de um pagamento, os dados de nome completo no cadastro do pagamento devem ser iguais ao dados de nome completo na conta atual. Caso contrário apresentar MSG004.
+### RNG004: Os campos Telefone 1 para contato e Telefone 2 para contato deverão possuir no mínimo 8 caracteres numéricos, e o campo Email para contato deverá possuir o caractere '@' para ser validado. Caso contrário apresentar MSG001.
 
 ***
 
@@ -23,8 +23,7 @@ Data|Versão|Descrição|Autor
 
 ### MSG001: Dados informados de forma incorreta [ERRO]
 ### MSG002: Cadastrado com sucesso [SUCESSO]
-### MSG003: Dados iguais à versão anterior![ERRO]
-### MSG004: Exclusão impossível! [ERRO]
-### MSG005: Excluído![SUCESSO]
-### MSG006: Sem conexão de internet para salvar dados! [ERRO]
+### MSG003: Sem conexão de internet para salvar dados! [ERRO]
+### MSG004: Assunto: Pagamento de conta validado. Conteúdo: O pagamento de titular [Nome do titular] com Código de fatura [Código da fatura] e valor [Valor pago] foi validado. [EMAIL]
+
 //Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
