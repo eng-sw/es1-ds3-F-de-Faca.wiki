@@ -18,7 +18,7 @@ P1. O contador solicita declarar imposto.
 P2. O sistema apresenta um formulário e a lista de movimentação no caixa. ([RNG005](./regras_mensagens#rng005))([IV004](./regras_mensagens#iv004))    
 P3. O contador preenche o formulário e solicita o cadastro do pagamento do imposto.     
 P4. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
-P5. O sistema redireciona o contador para a página de cadastrar pagamento e apresenta formulário para pré-preenchido.([RNG009](./regras_mensagens#rng009))([IV005](./regras_mensagens#iv005))       
+P5. O sistema redireciona o contador para a página de cadastrar pagamento e apresenta formulário para pré-preenchimento.([RNG009](./regras_mensagens#rng009))([IV005](./regras_mensagens#iv005))       
 P6. O contador preenche os dados requeridos. ([RNG009](./regras_mensagens#rng009))      
 P7. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
 P8. O caso de uso se encerra.
@@ -31,7 +31,7 @@ A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de u
 A1.3. Retorna a P7.
 
 #### A2. Emitir para receita
-A2.1. Em P4, O sistema emite uma cópia de documentos para o contado.
+A2.1. Em P4, O sistema emite uma cópia de documentos para o contador.
 A2.2  O contador valida os dados e emite de volta ao sistema. ([RNG007](./regras_mensagens#rng007)) ([MSG009](./regras_mensagens#msg009))
 A2.3  O sistema envia todos os dados e notas fiscais para a receita.
 A2.2. O sistema apresenta na tela uma mensagem. ([MSG006](./regras_mensagens#msg006))   
