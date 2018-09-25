@@ -24,7 +24,24 @@ P7. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
 
-#### A1 Gerar documentação do imposto. 
+#### A1. Gerar documentação do imposto. 
 A1.1. Em P6, O sistema verifica que o contador solicitou gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
 A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de uma caixa de texto flutuante. ([MSG005](./regras_mensagens#msg005))   
 A1.3. Retorna a P7.
+
+#### A2. Avaliar satisfação com valor do imposto
+A2.1. Em P6, O sistema verifica que o contador avaliou satisfação com valor do imposto.    
+A2.2. O sistema apresenta na tela uma mensagem. ([MSG006](./regras_mensagens#msg006))   
+A2.3. Retorna a P7.
+
+## Fluxos de Exceção:
+
+#### E1. Falha de validação no preenchimento de dados.
+E1.1. Em P5, o sistema verifica que um ou mais campos de preenchimento estão incorretos. ([RNG006](./regras_mensagens#rng006))
+E1.2. O sistema apresenta uma mensagem na tela.([MSG001](./regras_mensagens#msg001))
+E1.3. Retorna para P4.
+
+#### E2. Falha na informação do pagamento
+E2.1. Em P5, O sistema verifica invalidação do campo de informação do pagamento. ([RNG007](./regras_mensagens#rng007))
+E2.2. O sistema apresenta uma mensagem na tela.([MSG001](./regras_mensagens#msg001))
+E2.3. Retorna para P4.
