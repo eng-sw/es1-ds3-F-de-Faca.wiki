@@ -19,12 +19,13 @@ P1. O cliente entra no sistema.
 P2. O sistema apresenta lista de opções disponíveis.       
 P3. O cliente solicita pagar conta.  
 P4. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
-P5. O cliente preenche o formulário e solicita o cadastro.([RNG002](./regras_mensagens#rng002))  
+P5. O cliente preenche o formulário e retorna ao sistema.([RNG002](./regras_mensagens#rng002))  
 P6. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
-P7. O sistema redireciona o cliente para a página de cadastro de recebimento e apresenta formulário para preenchimento. ([RNG008](./regras_mensagens#rng008))   
-P8. O cliente preenche os dados requeridos. ([RNG008](./regras_mensagens#rng008))   
-P9. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))   
-P10. O caso de uso se encerra.     
+P7. O sistema redireciona o cliente para a página de principal, e notifica um funcionário que um pagamento foi efetuado. ([RNG008](./regras_mensagens#rng008))   
+P8. O funcionário solicita o formulário de cadastrar recebimento. ([RNG008](./regras_mensagens#rng008))   
+P9. O sistema apresenta o formulário ao funcionário. ([MSG002](./regras_mensagens#msg002))   
+P10. O funcionário preenche e solicita o cadastro do recebimento.
+P11. O sistema salva no banco de dados.   
 
 ## Fluxos Alternativos:
 
@@ -45,7 +46,7 @@ A1.6. Retorna o cliente P5.
 
 #### A2. Notificar via email
 
-A2.1. Em P6, o sistema verifica se o campo Email pagador foi preenchido. ([RNG002](./regras_mensagens#rng002)) 
+A2.1. Em P11, o sistema verifica se o campo Email pagador foi preenchido. ([RNG002](./regras_mensagens#rng002)) 
 
 A2.2. O sistema envia email de notificação contendo as informações fiscais. ([MSG004](./regras_mensagens#msg004))
 
