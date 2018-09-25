@@ -20,7 +20,7 @@ Data|Versão|Descrição|Autor
 
 ### RNG006: Todos os campos de informação de abatimentos: Tipo 1, 2 e 3, deverão ter no mínimo 3 caracteres para validação. Caso contrario apresentar MSG001.
 
-### RNG007: O campo de informação do pagamento deverá possuir no mínimo 5 caracteres alfabéticos para sua validação.  
+### RNG007: O contador sempre deve verificar os dados antes que sejam emitidos.  
 
 ### RNG008: Os campos para preenchimento são: Informação do pagamento, Valor, Tipo de saída do caixa, Autor, Email de notificação, Dia de vencimento mensal, Atraso máximo, Juros ao dia de atraso e Multa de atraso. Os dados de informação de pagamento e autor deverão ter no mínimo 5 caracteres alfabéticos. O Email de notificação deverá ter o caractere '@' para ser validado.
 
@@ -42,5 +42,6 @@ Data|Versão|Descrição|Autor
 ### MSG006: Foi emitido os dados para a receita! [Notificação]
 ### MSG007: Um cliente tentou fazer o pagamento mas o mesmo não consta no banco!Entrar em contato com o mesmo. [Notificação]
 ### MSG008: O banco não identificou o pagamento! [Notificação]
+### MSG009: Deseja emitir os dados atuais? [Confirmação]
 
 //Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
