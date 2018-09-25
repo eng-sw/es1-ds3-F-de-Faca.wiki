@@ -38,10 +38,10 @@ A2.3. Retorna a P7.
 
 #### E1. Falha de validação no preenchimento de dados.
 E1.1. Em P5, o sistema verifica que um ou mais campos de preenchimento estão incorretos. ([RNG006](./regras_mensagens#rng006))     
-E1.2. O sistema apresenta uma mensagem na tela.([MSG001](./regras_mensagens#msg001))    
+E1.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg001))    
 E1.3. Retorna para P4.    
 
 #### E2. Falha na informação do pagamento
 E2.1. Em P5, O sistema verifica invalidação do campo de informação do pagamento. ([RNG007](./regras_mensagens#rng007))  
-E2.2. O sistema apresenta uma mensagem na tela.([MSG001](./regras_mensagens#msg001))   
+E2.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg001))   
 E2.3. Retorna para P4.
