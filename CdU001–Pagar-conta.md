@@ -22,7 +22,7 @@ P4. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mens
 P5. O sistema redireciona o cliente para a página de principal. ([IV001](./prototipos#iv001))
 P6. O sistema notifica um funcionário que um pagamento foi efetuado. 
 P7. O funcionário solicita o formulário de cadastrar recebimento.  
-P8. O sistema apresenta o formulário ao funcionário. ([RNG008](./regras_mensagens#rng008)) ([IV005](./prototipos#iv005))
+P8. O sistema apresenta o formulário ao funcionário. ([RNG008](./regras_mensagens#rng008)) ([IV007](./prototipos#iv007))    
 P9. O funcionário preenche e solicita o cadastro do recebimento. ([MSG002](./regras_mensagens#msg002))   
 P10. O sistema salva no banco de dados.   
 
