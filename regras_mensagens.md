@@ -27,4 +27,4 @@ Data|Versão|Descrição|Autor
 ### MSG004: Exclusão impossível! [ERRO]
 ### MSG005: Excluído![SUCESSO]
 ### MSG006: Sem conexão de internet para salvar dados! [ERRO]
-//Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+//Mensagem a ser apresentada ao usuário [Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
