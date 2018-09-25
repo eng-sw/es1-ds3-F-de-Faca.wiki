@@ -1,4 +1,4 @@
-# CdU001 - Cadastrar pagamento
+# CdU001 - Pagar conta
 
 
 ### Histórico da Revisão
@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |24/09/18|1.0|Versão secundária|Emannuelli
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Cadastrar pagamento)"/>
+<img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]-(Pagar conta)"/>
 
 **Resumo**: Cadastro de pagamentos para controle de orçamento e pagamentos de impostos.  
 **Tipo**: Concreto  
