@@ -14,37 +14,39 @@ Data|Versão|Descrição|Autor
  - *Primário*: Contador
 
 ## Fluxo Principal de Eventos:
-P1. O contador entra no sistema.     
-P2. O sistema apresenta lista de opções disponíveis.    
-P3. O contador solicita declarar imposto.    
-P4. O sistema apresenta um formulário para ser preenchido. ([RNG005](./regras_mensagens#rng005))   
-P5. O contador preenche o formulário e solicita o cadastro do pagamento do imposto.     
-P6. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
-P7. O sistema redireciona o cliente para a página de cadastrar pagamento e apresenta formulário para preenchimento.([RNG009](./regras_mensagens#rng009))   
-P8. O cliente preenche os dados requeridos. ([RNG009](./regras_mensagens#rng009))      
-P9. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
-P10. O caso de uso se encerra.
+P1. O contador solicita declarar imposto.   
+P2. O sistema apresenta um formulário e a lista de movimentação no caixa. ([RNG005](./regras_mensagens#rng005))    
+P3. O contador preenche o formulário e solicita o cadastro do pagamento do imposto.     
+P4. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
+P5. O sistema redireciona o contador para a página de cadastrar pagamento e apresenta formulário para pré-preenchido.([RNG009](./regras_mensagens#rng009))   
+P6. O contador preenche os dados requeridos. ([RNG009](./regras_mensagens#rng009))      
+P7. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
+P8. O caso de uso se encerra.
 
 ## Fluxos Alternativos:
 
 #### A1. Gerar documentação do imposto. 
-A1.1. Em P6, O sistema verifica que o contador solicitou gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
+A1.1. Em P4, O sistema verifica que o contador solicitou gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
 A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de uma caixa de texto flutuante. ([MSG005](./regras_mensagens#msg005))   
 A1.3. Retorna a P7.
 
-#### A2. Avaliar satisfação com valor do imposto
-A2.1. Em P6, O sistema verifica que o contador avaliou satisfação com valor do imposto.    
+#### A2. Emitir para receita
+A2.1. Em P4, O sistema emite uma cópia de documentos para o contado.
+A2.2  O contador valida os dados e emite de volta ao sistema. ([RNG007](./regras_mensagens#rng007)) ([MSG009](./regras_mensagens#msg009))  
+A2.3  O sistema envia todos os dados e notas fiscais para a receita.
 A2.2. O sistema apresenta na tela uma mensagem. ([MSG006](./regras_mensagens#msg006))   
-A2.3. Retorna a P7.
+A2.3. Retorna a P4.
 
 ## Fluxos de Exceção:
 
 #### E1. Falha de validação no preenchimento de dados.
-E1.1. Em P5, o sistema verifica que um ou mais campos de preenchimento estão incorretos. ([RNG006](./regras_mensagens#rng006))     
+E1.1. Em P4, o sistema verifica que um ou mais campos de preenchimento estão incorretos. ([RNG006](./regras_mensagens#rng006))     
 E1.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg001))    
-E1.3. Retorna para P4.    
+E1.3. Retorna para P2.    
 
-#### E2. Falha na informação do pagamento
-E2.1. Em P5, O sistema verifica invalidação do campo de informação do pagamento. ([RNG007](./regras_mensagens#rng007))  
-E2.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg001))   
-E2.3. Retorna para P4.
+#### E2. Falha na informação
+E2.1. Em A2.2, O contador indica erro nos dados ([RNG007](./regras_mensagens#rng007))  
+E2.2. O sistema apresenta apresenta uma tela de report. 
+E2.3  O contador preenche as informações das inconsistências.
+E2.4  O sistema atualiza o banco de dados.([RNG002](./regras_mensagens#rng002))  
+E2.3. Retorna para P2.
