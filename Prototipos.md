@@ -19,4 +19,6 @@ Data|Versão|Descrição|Autor
 ![Interface Visual 5](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_cadastrarpagamento.png "Interface Visual 05") 
  ## IV006   
 ![Interface Visual 6](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_report.png "Interface Visual 06")  
+  ## IV007  
+![Interface Visual 7](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_recebimento.png "Interface Visual 07")  
  
