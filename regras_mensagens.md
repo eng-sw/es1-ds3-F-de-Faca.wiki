@@ -22,9 +22,9 @@ Data|Versão|Descrição|Autor
 
 ### RNG007: O contador sempre deve verificar os dados antes que sejam emitidos.  
 
-### RNG008: Os campos para preenchimento são: Informação do pagamento, Valor, Tipo de saída do caixa, Autor, Email de notificação, Dia de vencimento mensal, Atraso máximo, Juros ao dia de atraso e Multa de atraso. Os dados de informação de pagamento e autor deverão ter no mínimo 5 caracteres alfabéticos. O Email de notificação deverá ter o caractere '@' para ser validado.
+### RNG008: Os campos para preenchimento são: Informação do pagamento, Valor, Tipo de saída do caixa, De quem e um opcional de Código de documento. Os dados de Informação de pagamento e De quem deverão ter no mínimo 5 caracteres alfabéticos.
 
-### RNG009: Os campos para preenchimento são: Informação do pagamento, Valor, Nome completo, Email de notificação, Dia de vencimento mensal e  Atraso máximo. Os dados de informação do pagamento e nome completo deverão ter no mínimo 5 caracteres alfabéticos. O Email de notificação deverá ter o caractere '@' para ser validado.
+### RNG009: Os campos para preenchimento são: Informação do pagamento, Valor, Para quem,Tipo de saída do caixa e um opcional de Código de documento. Os dados de informação do pagamento e Para quem deverão ter no mínimo 5 caracteres alfabéticos.
 
 ### RNG010: O funcionário primeiramente vai tentar entrar em contato com o cliente via telefone, e caso não atenda, vai emitir o email para o cliente.
 
