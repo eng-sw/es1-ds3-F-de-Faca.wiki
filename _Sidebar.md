@@ -8,9 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Pagar conta](./CdU001–Pagar-conta)
- - [CdU002 - Cadastrar recebimento](./CdU002---Cadastrar-recebimento)
- - [CdU003 - Pagar faturamento](./CdU003---Pagar-faturamento)
- - [CdU004 - Declarar imposto](./CdU004---Declarar-imposto)
+ - [CdU002 - Declarar imposto](./CdU002---Declarar-imposto)
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
  - [CdT001 – Gerenciar Monografia](./CdT001-NOME-FUNCIONALIDADE)
