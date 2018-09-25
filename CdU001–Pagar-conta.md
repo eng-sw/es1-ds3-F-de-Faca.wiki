@@ -47,7 +47,7 @@ A1.6. Retorna o cliente P5.
 
 A2.1. Em P6, o sistema verifica se o campo Email pagador foi preenchido. ([RNG002](./regras_mensagens#rng002)) 
 
-A2.2. O sistema envia email de notificação. ([MSG004](./regras_mensagens#msg004))
+A2.2. O sistema envia email de notificação contendo as informações fiscais. ([MSG004](./regras_mensagens#msg004))
 
 A2.3. Retorna a P7.
 
