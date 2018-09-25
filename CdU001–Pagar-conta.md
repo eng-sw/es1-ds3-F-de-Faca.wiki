@@ -19,8 +19,11 @@ P2. O sistema apresenta lista de opções disponíveis.
 P3. O cliente solicita pagar conta.  
 P4. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))  
 P5. O cliente preenche o formulário e solicita o cadastro.([RNG002](./regras_mensagens#rng002))  
-P6. O sistema valida os dados e salva no banco de dados, fazendo o cadastro de recebimento com os dados informados também. ([MSG002](./regras_mensagens#msg002))       
-P7. O caso de uso se encerra.     
+P6. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))  
+P7. O sistema redireciona o cliente para a página de cadastro de recebimento e apresenta formulário para preenchimento. ([RNG008](./regras_mensagens#rng008))
+P8. O cliente preenche os dados requeridos. ([RNG008](./regras_mensagens#rng008)) 
+P9. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))   
+P10. O caso de uso se encerra.     
 
 ## Fluxos Alternativos:
 
