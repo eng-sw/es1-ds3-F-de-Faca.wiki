@@ -16,5 +16,7 @@ Data|Versão|Descrição|Autor
  ## IV004   
 ![Interface Visual 4](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_declararimposto.png "Interface Visual 04")
  ## IV005   
-![Interface Visual 5](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_cadastrarpagamento.png "Interface Visual 05")  
+![Interface Visual 5](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_cadastrarpagamento.png "Interface Visual 05") 
+ ## IV006   
+![Interface Visual 6](https://raw.githubusercontent.com/wiki/eng-sw/es1-ds3-F-de-Faca/pagina_report.png "Interface Visual 06")  
  
