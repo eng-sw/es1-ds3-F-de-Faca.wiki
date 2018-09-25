@@ -69,6 +69,6 @@ E2.2. O sistema notifica um funcionário. ([MSG007](./regras_mensagens#rng007))
 
 E2.3. O sistema se o campo Email pagador foi preenchido emite uma notificação por e-mail para o pagador. ([MSG008](./regras_mensagens#rng008)) 
 
-E2.4. O funcionário entra em contato com o pagador.
+E2.4. O funcionário entra em contato com o pagador. ([RNG010](./regras_mensagens#rng010)) 
 
 E2.5. Retorna para P2.
