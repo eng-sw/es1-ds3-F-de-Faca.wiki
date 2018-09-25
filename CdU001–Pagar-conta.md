@@ -65,9 +65,9 @@ E1.3. Retorna para P4.
 
 E2.1. Em P4, os dados do pagamento não consta no banco. ([RNG011](./regras_mensagens#rng011)) 
 
-E2.2. O sistema notifica um funcionário.
+E2.2. O sistema notifica um funcionário. ([MSG007](./regras_mensagens#rng007)) 
 
-E2.3. O sistema se o campo Email pagador foi preenchido emite uma notificação por e-mail para o pagador.
+E2.3. O sistema se o campo Email pagador foi preenchido emite uma notificação por e-mail para o pagador. ([MSG008](./regras_mensagens#rng008)) 
 
 E2.4. O funcionário entra em contato com o pagador.
 
