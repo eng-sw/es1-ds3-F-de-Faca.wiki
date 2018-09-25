@@ -4,6 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 |10/09/18|2.0|------- | Emannuelli
+|24/09/18|3.0|------- | Luiz Henrique
 
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
