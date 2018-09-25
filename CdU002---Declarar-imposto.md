@@ -25,6 +25,6 @@ P7. O caso de uso se encerra.
 ## Fluxos Alternativos:
 
 #### A1 Gerar documentação do imposto. 
-A1.1. Em P4, O contador solicita gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
+A1.1. Em P6, O sistema verifica que o contador solicitou gerar documentação do imposto ao marcar a checkbox de Gerar documentação do imposto.    
 A1.2. O sistema emite ao contador uma cópia dos dados preenchidos através de uma caixa de texto flutuante. ([MSG005](./regras_mensagens#msg005))   
 A1.3. Retorna a P7.
