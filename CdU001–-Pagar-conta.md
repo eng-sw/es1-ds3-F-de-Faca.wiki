@@ -51,7 +51,7 @@ A2.3. Retorna a P7.
 
 #### E1. Erro no preenchimento
 
-E1.1. Em P5, o sistema verifica que os dados não correspondem a RNG002.([RNG002](./regras_mensagens#rng002)) 
+E1.1. Em P5, o sistema verifica que os dados não correspondem a RNG002. ([RNG002](./regras_mensagens#rng002)) 
 
 E1.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg001))
 
