@@ -16,7 +16,11 @@ Data|Versão|Descrição|Autor
 
 ### RNG004: Os campos Telefone 1 para contato e Telefone 2 para contato deverão possuir no mínimo 8 caracteres numéricos, e o campo Email para contato deverá possuir o caractere '@' para ser validado. Caso contrário apresentar MSG001.
 
-### RNG005: Os campos para preenchimento serão: Informação do pagamento e  Informação de abatimentos: Tipo 1, Tipo 2 e Tipo 3. Também haverá uma checkbox opcional para Gerar documentação do imposto.
+### RNG005: Os campos para preenchimento serão: Informação do pagamento e Informação de abatimentos: Tipo 1, Tipo 2 e Tipo 3. Também haverá  uma checkbox para Gerar documentação do imposto e uma opção para avaliar satisfação com valor do imposto, ambos opcionais.
+
+### RNG006: Todos os campos de informação de abatimentos: Tipo 1, 2 e 3, deverão ter no mínimo 3 caracteres para validação. Caso contrario apresentar MSG001.
+
+### RNG007: O campo de informação do pagamento deverá possuir no mínimo 5 caracteres alfabéticos para sua validação.  
 
 ***
 
@@ -28,5 +32,6 @@ Data|Versão|Descrição|Autor
 ### MSG003: Sem conexão de internet para salvar dados! [ERRO]
 ### MSG004: Assunto: Pagamento de conta validado. Conteúdo: O pagamento de titular [Nome do titular] com Código de fatura [Código da fatura] e valor [Valor pago] foi validado. [EMAIL]
 ### MSG005: Imposto declarado. Informação do pagamento: [Informação do pagamento], Informação de abatimentos: Tipo 1: [Tipo 1], Tipo 2: [Tipo 2] e Tipo 3: [Tipo 3]. [Notificação]
+### MSG006: Obrigado(a) por avaliar satisfação com valor do imposto! [Notificação]
 
 //Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
