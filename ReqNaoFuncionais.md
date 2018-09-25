@@ -29,40 +29,40 @@ Data|Versão|Descrição|Autor
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
-* RNF007. O sistema deverá adotar um estilo de cores azul e lilás, com fonte padrão ABNT.
+* RNF009. O sistema deverá adotar um estilo de cores azul e lilás, com fonte padrão ABNT.
 
 ## Padrão de Navegação e Leiaute
 <sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
-* RNF008. O sistema será construído para rodar em ambiente web. Deverá possuir um design responsivo (para se adaptar a Smartphone, tablet ou computador).
+* RNF010. O sistema será construído para rodar em ambiente web. Deverá possuir um design responsivo (para se adaptar a Smartphone, tablet ou computador).
 
 ## Consistência das Interfaces com Usuário
 <sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
-* RNF009. O sistema deverá informar de imediato através de uma caixa de texto flutuante, uma resposta obtida de uma ação do usuário: como por exemplo cadastrar pagamento, onde poderá ter sucesso na ação ou erro, esclarecendo o que foi feito ao interagir com algum setor no sistema.
+* RNF011. O sistema deverá informar de imediato através de uma caixa de texto flutuante, uma resposta obtida de uma ação do usuário: como por exemplo cadastrar pagamento, onde poderá ter sucesso na ação ou erro, esclarecendo o que foi feito ao interagir com algum setor no sistema.
 
 ## Interfaces com Sistemas Externos
 <sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
-* RNF010. O sistema irá utilizar somente seu banco de dados interno, não tendo comunicação com sistemas externos.
+* RNF012. O sistema irá utilizar somente seu banco de dados interno, não tendo comunicação com sistemas externos.
 
 ## Interfaces de Hardware
 <sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
-* RNF011. É necessário para o sistema um teclado alfanumérico para o preenchimento dos dados no login.
+* RNF013. É necessário para o sistema um teclado alfanumérico para o preenchimento dos dados no login.
 
 ## Interfaces de Comunicação
 <sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
-* RNF012. O sistema deverá apresentar modo offline para os utilizadores em sua página de dados, salvando cada dado cadastrado no cache do pc do utilizador, para visualização posterior.
+* RNF014. O sistema deverá apresentar modo offline para os utilizadores em sua página de dados, salvando cada dado cadastrado no cache do pc do utilizador, para visualização posterior.
 
 ## Licenciamento
 <sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
-* RNF013. O sistema será disponibilizado para todas as pessoas que fizerem o cadastro, validando seus dados através de uma regra de negócio referente ao login.
+* RNF015. O sistema será disponibilizado para todas as pessoas que fizerem o cadastro, validando seus dados através de uma regra de negócio referente ao login.
 
 ## Legal
 <sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
-* RNF014. Todo e qualquer logo apresentado no sistema, deverá apresentar um certificado de marca registrada ao ser selecionado, buscando a URL referente ao endereço original do logo e apresentando-a em uma caixa de texto flutuante.
+* RNF016. Todo e qualquer logo apresentado no sistema, deverá apresentar um certificado de marca registrada ao ser selecionado, buscando a URL referente ao endereço original do logo e apresentando-a em uma caixa de texto flutuante.
 
 ## Padrões
 <sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
-* RNF015. O sistema terá padrão de cadastro por indústria para usabilidade em empresas, com a referência de autenticidade localizada em uma seção da página inicial.
+* RNF017. O sistema terá padrão de cadastro por indústria para usabilidade em empresas, com a referência de autenticidade localizada em uma seção da página inicial.
 
 ## Documentação do sistema
 <sub> _Defina aqui os requisitos para a documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades, etc. Defina o que é esperado de documentação e quem será responsável por cria-la._ </sub>  
-* RNF016. O sistema terá como responsável de sua documentação o admin, que poderá compartilhar novidades ou sistemas de ajuda para novos usuários, assim como a documentação original de uso e acordo ao usar o sistema.
+* RNF018. O sistema terá como responsável de sua documentação o admin, que poderá compartilhar novidades ou sistemas de ajuda para novos usuários, assim como a documentação original de uso e acordo ao usar o sistema.
