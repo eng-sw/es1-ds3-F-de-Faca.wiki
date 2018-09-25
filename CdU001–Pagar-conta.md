@@ -45,8 +45,6 @@ A2.2. O sistema envia email de notificação. ([MSG004](./regras_mensagens#msg00
 
 A2.3. Retorna a P7.
 
-
-
 ## Fluxos de Exceção:
 
 #### E1. Erro no preenchimento
