@@ -45,8 +45,8 @@ E1.2. O sistema apresenta uma mensagem na tela. ([MSG001](./regras_mensagens#msg
 E1.3. Retorna para P2.    
 
 #### E2. Falha na informação
-E2.1. Em A2.2, O contador indica erro nos dados ([RNG007](./regras_mensagens#rng007))   
-E2.2. O sistema apresenta apresenta uma tela de report. ([IV006](./regras_mensagens#iv006)) 
-E2.3  O contador preenche as informações das inconsistências. 
-E2.4  O sistema atualiza o banco de dados.([RNG002](./regras_mensagens#rng002))   
-E2.3. Retorna para P2. 
+E2.1. Em A2.2, O contador indica erro nos dados ([RNG007](./regras_mensagens#rng007))    
+E2.2. O sistema apresenta apresenta uma tela de report. ([IV006](./regras_mensagens#iv006))  
+E2.3.  O contador preenche as informações das inconsistências.    
+E2.4.  O sistema atualiza o banco de dados.([RNG002](./regras_mensagens#rng002))      
+E2.3. Retorna para P2.     
