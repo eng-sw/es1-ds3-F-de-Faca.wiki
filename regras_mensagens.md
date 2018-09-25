@@ -25,6 +25,10 @@ Data|Versão|Descrição|Autor
 ### RNG008: Os campos para preenchimento são: Informação do pagamento, Valor, Tipo de saída do caixa, Autor, Email de notificação, Dia de vencimento mensal, Atraso máximo, Juros ao dia de atraso e Multa de atraso. Os dados de informação de pagamento e autor deverão ter no mínimo 5 caracteres alfabéticos. O Email de notificação deverá ter o caractere '@' para ser validado.
 
 ### RNG009: Os campos para preenchimento são: Informação do pagamento, Valor, Nome completo, Email de notificação, Dia de vencimento mensal e  Atraso máximo. Os dados de informação do pagamento e nome completo deverão ter no mínimo 5 caracteres alfabéticos. O Email de notificação deverá ter o caractere '@' para ser validado.
+
+### RNG010: O funcionário primeiramente vai tentar entrar em contato com o cliente via telefone, e caso não atenda, vai emitir o email para o cliente.
+
+### RNG011: O pagamento deve sempre constar no banco.
 ***
 
 ## 2. Mensagens do Sistema  
