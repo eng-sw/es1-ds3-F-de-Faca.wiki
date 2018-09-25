@@ -15,16 +15,16 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Funcionário
 
 ## Fluxo Principal de Eventos:     
-P1. O cliente solicita pagar conta. 
-P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))([IV002](./prototipos#iv002))
-P3. O cliente preenche o formulário e retorna ao sistema.([RNG002](./regras_mensagens#rng002))  
-P4. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))    
-P5. O sistema redireciona o cliente para a página principal. ([IV001](./prototipos#iv001))
-P6. O sistema notifica um funcionário que um pagamento foi efetuado. 
-P7. O funcionário solicita o formulário de cadastrar recebimento.  
-P8. O sistema apresenta o formulário ao funcionário. ([RNG008](./regras_mensagens#rng008)) ([IV007](./prototipos#iv007))    
-P9. O funcionário preenche e solicita o cadastro do recebimento. ([MSG002](./regras_mensagens#msg002))   
-P10. O sistema salva no banco de dados.   
+P1. O cliente solicita pagar conta.  
+P2. O sistema apresenta um formulário para ser preenchido. ([RNG001](./regras_mensagens#rng001))([IV002](./prototipos#iv002))  
+P3. O cliente preenche o formulário e retorna ao sistema.([RNG002](./regras_mensagens#rng002))   
+P4. O sistema valida os dados e salva no banco de dados. ([MSG002](./regras_mensagens#msg002))     
+P5. O sistema redireciona o cliente para a página principal. ([IV001](./prototipos#iv001))  
+P6. O sistema notifica um funcionário que um pagamento foi efetuado.  
+P7. O funcionário solicita o formulário de cadastrar recebimento.   
+P8. O sistema apresenta o formulário ao funcionário. ([RNG008](./regras_mensagens#rng008)) ([IV007](./prototipos#iv007))     
+P9. O funcionário preenche e solicita o cadastro do recebimento. ([MSG002](./regras_mensagens#msg002))    
+P10. O sistema salva no banco de dados.    
 P11. O caso de uso se encerra. 
 
 ## Fluxos Alternativos:
