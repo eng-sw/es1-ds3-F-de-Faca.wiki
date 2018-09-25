@@ -12,6 +12,7 @@ Data|Versão|Descrição|Autor
 **Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Cliente
+ - *Secundário*: Funcionário
 
 ## Fluxo Principal de Eventos:
 P1. O cliente entra no sistema.       
@@ -35,9 +36,11 @@ A1.2. O sistema apresenta campos para serem preenchidos.([RNG003](./regras_mensa
 
 A1.3. O cliente preenche os campos solicitados.  
 
-A1.4. O sistema valida e salva no banco de dados. ([RNG004](./regras_mensagens#rng004))  
+A1.4. O sistema valida e apresenta a um funcionário. ([RNG004](./regras_mensagens#rng004))  
 
-A1.5. Retorna a P5.
+A1.5. O funcionário entre em contato com o cliente e negocia a dívida.
+
+A1.6. Retorna o cliente P5.
 
 
 #### A2. Notificar via email
