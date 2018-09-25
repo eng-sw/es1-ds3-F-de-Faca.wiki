@@ -39,7 +39,7 @@ Data|Versão|Descrição|Autor
 ### MSG003: Sem conexão de internet para salvar dados! [ERRO]
 ### MSG004: Assunto: Pagamento de conta validado. Conteúdo: O pagamento de titular [Nome do titular] com Código de fatura [Código da fatura] e valor [Valor pago] foi validado. [EMAIL]
 ### MSG005: Imposto declarado. Informação do pagamento: [Informação do pagamento], Informação de abatimentos: Tipo 1: [Tipo 1], Tipo 2: [Tipo 2] e Tipo 3: [Tipo 3]. [Notificação]
-### MSG006: Obrigado(a) por avaliar satisfação com valor do imposto! [Notificação]
+### MSG006: Foi emitido os dados para a receita! [Notificação]
 ### MSG007: Um cliente tentou fazer o pagamento mas o mesmo não consta no banco!Entrar em contato com o mesmo. [Notificação]
 ### MSG008: O banco não identificou o pagamento! [Notificação]
 
