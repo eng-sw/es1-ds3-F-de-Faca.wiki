@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 * RNF001. O sistema irá suportar português e inglês como linguagens principais.
-* RNF002. O sistema irá possuir um sistema de login de utilizadores, onde cada utilizador deve identificar-se através de um username e password. O username deverá ser único por usuário e o password deverá ter no mínimo 8 caracteres, incluindo um número e simbolo.
+* RNF002. O sistema terá suporte para deficientes auditivos. 
 
 
 ## Confiabilidade
@@ -19,10 +19,12 @@ Data|Versão|Descrição|Autor
 ## Performance  
 <sub> _Defina aqui questões de performance como o tempo de resposta, vazão de informação, capacidade e tempos para iniciação e finalização do sistema._ </sub>  
 * RNF005. O tempo de resposta após autenticação de login não poderá ultrapassar 5 segundos.
+* RNF006. O sistema terá capacidade de operar com até 50 usuário conectados ao mesmo tempo.
 
 ## Suportabilidade
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
-* RNF006. O sistema fará questionários mensais durante um ano com os usuários que usam o sistema para retorno de uso.
+* RNF007. O sistema fará questionários mensais durante um ano com os usuários que usam o sistema para retorno de uso.
+* RNF008. O sistema terá uma api para a modificação e manutenção de softwares internos do sistema.
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
