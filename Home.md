@@ -1,5 +1,5 @@
 # Documentação do Sistema  
- - [Diagrama de Caso de Uso](./Diagrama-de-caso-de-uso)
+ - [Diagrama de Caso de Uso](./Diagramas)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
